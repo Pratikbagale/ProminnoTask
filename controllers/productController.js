@@ -89,7 +89,7 @@ exports.generateProductPDF = (req, res) => {
 
     doc.pipe(res);
 
-    // 📄 Content
+    //  Content
     doc.fontSize(20).text("Product Details", { align: "center" });
     doc.moveDown();
 
@@ -100,7 +100,7 @@ exports.generateProductPDF = (req, res) => {
     doc.text(`Price: ₹${data.price}`);
     doc.moveDown();
 
-    // 🖼️ Image
+    //  Image
     if (data.image_url) {
       const imagePath = path.resolve(data.image_url);
 
